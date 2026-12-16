@@ -233,7 +233,6 @@ section{break-inside:avoid}
   drawSkills();
 
   var missions=[
-    {id:1,company:"Kerhis — Châteaulin",date:"Mars 2025 – oct. 2025",title:"Modernisation d'un ERP métier agricole",role:"Développeur senior .NET / expert data",realizations:["Audit et optimisation de requêtes SQL complexes, pour garder l'ERP fluide malgré de forts volumes.","Développement des besoins métier."],tech:["C#",".NET Framework","SQL Server","Git"]},
     {id:2,company:"Guelt — Quimperlé",date:"Déc. 2022 – fév. 2025",title:"Vision industrielle et contrôle qualité",role:"Développeur vision industrielle",realizations:["Intégration et pilotage de matériel Beckhoff et de systèmes de capture.","Maintenance et évolution de logiciels de vision (C#, VisionPro, In-Sight).","Solutions de deep learning avec Cognex DL Studio."],tech:["C#","Cognex DL Studio","VisionPro","In-Sight","Beckhoff","Basler"]},
     {id:3,company:"VFI System — Lannion",date:"Fév. 2020 – oct. 2022",title:"Vision et automatisme, industrie 4.0",role:"Développeur application et vision",realizations:["IHM de pilotage en WPF / MVVM, conçues pour l'atelier.","Métrologie avec Cognex VisionPro et Halcon.","Contrôle qualité de packs batterie.","Intégration Beckhoff et cycles machine en LabView et Python."],tech:["C#","WPF","MVVM","LabView","Python","Cognex","Halcon","Beckhoff"]},
     {id:4,company:"MK Automotive — Sablé-sur-Sarthe",date:"Fév. 2016 – mai 2019",title:"Traçabilité aéronautique (H24/7)",role:"Chef de projet informatique industrielle",realizations:["Maintenance évolutive d'applications de suivi de production, sans arrêt de service.","SQL Server et rapports SSRS pour les indicateurs de production.","Portail de supervision ASP.NET pour le pilotage des flux."],tech:["ASP.NET","C#","SQL Server","SSRS","IIS"]},
@@ -260,7 +259,7 @@ section{break-inside:avoid}
     art.innerHTML="<h3>"+esc(m.company)+" — "+esc(m.date)+"</h3><p>"+esc(m.role)+". "+esc(m.title)+"</p><ul>"+m.realizations.map(function(r){return "<li>"+esc(r)+"</li>";}).join("")+"</ul><p>Techniques : "+esc(m.tech.join(", "))+".</p>";
     printBox.appendChild(art);
   });
-  show(1);
+  show(2);
 
   document.getElementById("contact-form").onsubmit=function(e){
     e.preventDefault();

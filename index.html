@@ -159,6 +159,7 @@ section{break-inside:avoid}
       <h2>Langue et secteurs</h2>
       <p><strong>Anglais — intermédiaire</strong></p>
       <p class="muted">Lecture de documentations techniques et échanges avec des partenaires internationaux.</p>
+      <p><strong>Permis B, véhiculé</strong></p>
       <ul class="chips">
         <li>Automobile</li><li>Aéronautique (H24)</li><li>Électronique</li><li>Agroalimentaire et pharma</li><li>Logistique et courrier</li>
       </ul>
@@ -207,7 +208,7 @@ section{break-inside:avoid}
     ["C#","lang"],["Python","lang"],["C++","lang"],["VB.NET / VB6","lang"],["SQL","lang"],["ASP.NET","lang"],
     ["Cognex VisionPro","vision"],["MVTec Halcon","vision"],["OpenCV","vision"],["Deep Learning / CNN","vision"],["Cognex DL Studio","vision"],
     ["Contrôleurs Beckhoff","hw"],["Caméras GigE / USB3","hw"],["Protocoles Modbus","hw"],["Imprimantes Zebra (ZPL)","hw"],
-    ["Visual Studio","data"],["LabView","data"],["WPF / MVVM","data"],["SQL Server / Oracle","data"],["POO / Clean code","data"]
+    ["PHP / HTML","lang"],["Visual Studio","data"],["LabVIEW / outils NI","data"],["WPF / MVVM","data"],["WinForms","data"],["SQL Server / Oracle / Db2","data"],["Photoshop / Gimp","data"],["POO / Clean code","data"]
   ];
   var filters=[["all","Tout"],["lang","Langages"],["vision","Vision et IA"],["hw","Matériel"],["data","Méthodes"]];
   var cat="all";
@@ -234,9 +235,11 @@ section{break-inside:avoid}
 
   var missions=[
     {id:2,company:"Guelt — Quimperlé",date:"Déc. 2022 – fév. 2025",title:"Vision industrielle et contrôle qualité",role:"Développeur vision industrielle",context:"Guelt conçoit à Quimperlé des lignes de process, de conditionnement et de fin de ligne, surtout pour l'agroalimentaire. La mission porte sur les tests qualité produit en fin de ligne.",realizations:["Tests qualité produit en fin de ligne : capture avec caméras Basler et pilotage du matériel Beckhoff.","Maintenance et évolution des logiciels de vision en C#, autour de Cognex VisionPro, In-Sight et de leurs API.","Contrôles par deep learning avec Cognex DL Studio, pour les défauts que la vision classique ne suffit pas à isoler."],tech:["C#","Cognex DL Studio","VisionPro","In-Sight","Beckhoff","Basler"]},
-    {id:3,company:"VFI System — Lannion",date:"Fév. 2020 – oct. 2022",title:"Vision et automatisme, industrie 4.0",role:"Développeur application et vision",realizations:["IHM de pilotage en WPF / MVVM, conçues pour l'atelier.","Métrologie avec Cognex VisionPro et Halcon.","Contrôle qualité de packs batterie.","Intégration Beckhoff et cycles machine en LabView et Python."],tech:["C#","WPF","MVVM","LabView","Python","Cognex","Halcon","Beckhoff"]},
-    {id:4,company:"MK Automotive — Sablé-sur-Sarthe",date:"Fév. 2016 – mai 2019",title:"Traçabilité aéronautique (H24/7)",role:"Chef de projet informatique industrielle",realizations:["Maintenance évolutive d'applications de suivi de production, sans arrêt de service.","SQL Server et rapports SSRS pour les indicateurs de production.","Portail de supervision ASP.NET pour le pilotage des flux."],tech:["ASP.NET","C#","SQL Server","SSRS","IIS"]},
-    {id:5,company:"Neopost Industrie — Le Lude",date:"Avr. 2000 – déc. 2015",title:"Gestion des flux postaux mondiaux",role:"Développeur logiciel et bancs de test",realizations:["Bancs de test et outils de production en VB6, C++, C# et VB.NET.","Interface avec l'ERP SAP pour la remontée de traçabilité.","Pilotage d'imprimantes Zebra pour l'étiquetage international et la tarification."],tech:["VB6","C++",".NET","SAP","SQL Server","Oracle","Zebra ZPL"]}
+    {id:3,company:"VFI System — Lannion",date:"Fév. 2020 – oct. 2022",title:"Vision et automatisme, industrie 4.0",role:"Développeur application et vision",realizations:["IHM de pilotage en WPF / MVVM, conçues pour l'atelier.","Métrologie avec Cognex VisionPro et Halcon.","Contrôle qualité de packs batterie.","Intégration Beckhoff et cycles machine en LabVIEW et Python."],tech:["C#","WPF","MVVM","WinForms","LabVIEW","Python","Cognex","Halcon","Beckhoff"]},
+    {id:6,company:"Allflex — Vitré",date:"3 mois · 2019-2020",title:"Mission courte",role:"Développement informatique",context:"Mission de trois mois à Vitré, entre MK Automotive et VFI System.",realizations:[],tech:[]},
+    {id:7,company:"Transport Breger — Laval",date:"4 mois · 2019-2020",title:"Mission courte",role:"Développement informatique",context:"Mission de quatre mois à Laval, entre MK Automotive et VFI System.",realizations:[],tech:[]},
+    {id:4,company:"MK Automotive — Sablé-sur-Sarthe",date:"Mars 2016 – mai 2019",title:"Traçabilité d'une aube aéronautique",role:"Chef de projet informatique industrielle",context:"Fabrication de pièces et de moteurs pour l'automobile et l'aéronautique. Mise en place de la production et de la traçabilité d'une pièce aéronautique (aube) : informatique, suivi fournisseurs et services.",realizations:["Outils de traçabilité pour la chaîne de production aéronautique.","Logiciels et services en C# et VB.NET.","Administration des serveurs SQL et IIS.","Développement web en ASP.NET et PHP.","Rapports SSRS et requêtes SQL."],success:"Ligne de production fonctionnelle 24 h/24. Stockage sur matériel Hitachi, validé aux normes aéronautiques. Référence : Étienne Braud, directeur du site de Sablé-sur-Sarthe.",tech:["C#","VB.NET","ASP.NET","PHP","SQL Server","SSRS","IIS"]},
+    {id:5,company:"Neopost Industrie — Le Lude",date:"Avr. 2000 – déc. 2015",title:"Machines à affranchir et logiciels postaux",role:"Développeur informatique",context:"Fabricant de machines à affranchir et acteur du courrier. Conception et développement, avec la R&D, la qualité, les méthodes, et les postes ou distributeurs de plusieurs pays (Pays-Bas, États-Unis, Royaume-Uni, Israël, France).",realizations:["Logiciels de production, de tests et de services en VB6, C++, C# et VB.NET.","Sites web en ASP.NET.","Administration des bases MS SQL et des serveurs web IIS.","Interfaçage Photoshop et Gimp pour les slogans et les town dies (cercles de ville).","Traçabilité depuis et vers l'ERP SAP."],success:"Changements de tarifs mondiaux avec les administrations et les distributeurs locaux, dont Colissimo : étiquettes Zebra et adressage des kits. Suite logicielle des slogans et town dies, de l'ordre de fabrication à la livraison. Bancs de test pour trois nouvelles machines, et évolution des lignes existantes.",tech:["VB6","C++","C#","VB.NET","ASP.NET","IIS","SQL Server","Oracle","Db2","Zebra","SAP"]}
   ];
   var current=1;
   var list=document.getElementById("mission-list");
@@ -247,7 +250,7 @@ section{break-inside:avoid}
     current=id;
     var m=missions.filter(function(x){return x.id===id;})[0];
     Array.prototype.forEach.call(list.children,function(b){b.setAttribute("aria-selected", b.dataset.id==id?"true":"false");});
-    detail.innerHTML='<p class="muted">'+esc(m.date)+'</p><h3>'+esc(m.company)+'</h3><p class="muted">'+esc(m.role)+'</p><p class="banner">'+esc(m.title)+'</p>'+(m.context?'<p>'+esc(m.context)+'</p>':'')+'<h4>Réalisations</h4><ul>'+m.realizations.map(function(r){return "<li>"+esc(r)+"</li>";}).join("")+'</ul><h4>Environnement</h4><ul class="tags">'+m.tech.map(function(t){return "<li>"+esc(t)+"</li>";}).join("")+"</ul>";
+    detail.innerHTML='<p class="muted">'+esc(m.date)+'</p><h3>'+esc(m.company)+'</h3><p class="muted">'+esc(m.role)+'</p><p class="banner">'+esc(m.title)+'</p>'+(m.context?'<p>'+esc(m.context)+'</p>':'')+(m.realizations.length?'<h4>Réalisations</h4><ul>'+m.realizations.map(function(r){return "<li>"+esc(r)+"</li>";}).join("")+'</ul>':'')+(m.success?'<h4>Résultat</h4><p>'+esc(m.success)+'</p>':'')+(m.tech.length?'<h4>Environnement</h4><ul class="tags">'+m.tech.map(function(t){return "<li>"+esc(t)+"</li>";}).join("")+'</ul>':'');
   }
   missions.forEach(function(m){
     var b=document.createElement("button");
@@ -256,7 +259,7 @@ section{break-inside:avoid}
     b.onclick=function(){show(m.id);};
     list.appendChild(b);
     var art=document.createElement("article");
-    art.innerHTML="<h3>"+esc(m.company)+" — "+esc(m.date)+"</h3><p>"+esc(m.role)+". "+esc(m.title)+"</p>"+(m.context?"<p>"+esc(m.context)+"</p>":"")+"<ul>"+m.realizations.map(function(r){return "<li>"+esc(r)+"</li>";}).join("")+"</ul><p>Techniques : "+esc(m.tech.join(", "))+".</p>";
+    art.innerHTML="<h3>"+esc(m.company)+" — "+esc(m.date)+"</h3><p>"+esc(m.role)+". "+esc(m.title)+"</p>"+(m.context?"<p>"+esc(m.context)+"</p>":"")+(m.realizations.length?"<ul>"+m.realizations.map(function(r){return "<li>"+esc(r)+"</li>";}).join("")+"</ul>":"")+(m.success?"<p>"+esc(m.success)+"</p>":"")+(m.tech.length?"<p>Techniques : "+esc(m.tech.join(", "))+".</p>":"");
     printBox.appendChild(art);
   });
   show(2);
